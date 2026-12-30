@@ -1,4 +1,4 @@
-const key='cardscan-20261230-1'
+const key='cardscan-20261230-2'
 const files=['./','./cv.js','./scan.js','./heic.js','./app.js','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'].map(p=>new URL(p,self.registration.scope).href)
 self.oninstall=e=>e.waitUntil((async()=>{
  const c=await caches.open(key)
